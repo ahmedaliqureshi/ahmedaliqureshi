@@ -1,5 +1,7 @@
 <h1 align="center">Scholor at CFI B25 Syed Ahmed Ali Qureshi</h1>
+<h1 align= "center">Not just a solution, but an engine of solutions </h1>
 <h3 align="center">A full-stack developer with AI</h3>
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmedaliqureshi&label=Profile%20views&color=0e75b6&style=flat" alt="ahmedaliqureshi" /> </p>
 
