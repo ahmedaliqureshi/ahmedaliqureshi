@@ -1,4 +1,4 @@
-<h1 align="center">Scholor at CFI B25 Syed Ahmed Ali Qureshi</h1>
+<h1 align="center"> Syed Ahmed Ali Qureshi</h1>
 <h1 align= "center">Not just a solution, but an engine of solutions </h1>
 <h3 align="center">A full-stack developer with AI</h3>
 
